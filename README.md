@@ -7,8 +7,14 @@ Claude AI implemented it.
 
 ## Load with
 ```smalltalk
-    Metacello new
-        baseline: 'WbBrowser';
-        repository: 'github://koendehondt/webbrowser-for-pharo:master/src';
-        load
+Metacello new
+    baseline: 'WbBrowser';
+    repository: 'github://koendehondt/webbrowser-for-pharo:master/src';
+    load
+```
+
+## Examples
+```smalltalk
+WbBrowser openOn: 'https://esug.org'.
+WbBrowser openOn: 'https://pharo.org'.
 ```
